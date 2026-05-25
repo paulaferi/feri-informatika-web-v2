@@ -3,20 +3,13 @@ import sveltia from "astro-loader-sveltia-cms";
 
 export default defineConfig({
   site: "https://paulaferi.github.io",
-  base: "/feri-informatika-web",
-  vite: {
-    resolve: {
-      alias: {
-        "@": "/src",
-      },
-    },
-  },
+  base: "/feri-informatika-web-v2",
   integrations: [
     sveltia({
       config: {
         backend: {
           name: "github",
-          repo: "paulaferi/feri-informatika-web",
+          repo: "paulaferi/feri-informatika-web-v2",
           branch: "main",
         },
         media_folder: "/src/assets/media",
